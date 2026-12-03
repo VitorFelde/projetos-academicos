@@ -1,7 +1,12 @@
-# 💻 Projetos de Desenvolvimento & Estudos (TADS - IFPR)
+# 💻 Development & Academic Projects (TADS - IFPR)
 
-Repositório centralizador dos projetos práticos e aplicações desenvolvidas durante o curso de **Tecnologia em Análise e Desenvolvimento de Sistemas** no **Instituto Federal do Paraná (IFPR - Campus Foz do Iguaçu)**, além de estudos pessoais focados em **Back-End**.
+Central repository for practical projects and applications developed during the **Systems Analysis and Development** degree at the **Federal Institute of Paraná (IFPR - Campus Foz do Iguaçu)**, alongside personal studies focused on **Back-End Development**.
 
-## 📂 Projetos Disponíveis
+
+
+## 📂 Available Projects
+
+
+| **[Fighter Management System](./sistema-lutadores-mvc)** | Full CRUD web application with entity relationships, back-end validation, and relational database persistence. | PHP, MySQL, Bootstrap, MVC/DAO | [View code](./sistema-lutadores-mvc) |
 
 
