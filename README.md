@@ -6,7 +6,7 @@ Central repository for practical projects and applications developed during the 
 
 ## 📂 Available Projects
 
-| **[Salary calculator](salary-calculator)** | Use of functions, structs and structures to calculate a salary of a person based on factors, that the user will set.
+| **[Salary calculator](salary-calculator)** |Console application using functions and structs to calculate employee salaries based on custom performance and education factors. | (C)
 
 | **[Fighter Management System](mvc-crud-fighters-system)** | Full CRUD web application with entity relationships, back-end validation, and relational database persistence. | PHP, MySQL, Bootstrap, MVC/DAO.
 
