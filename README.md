@@ -7,6 +7,6 @@ Central repository for practical projects and applications developed during the 
 ## 📂 Available Projects
 
 
-| **[Fighter Management System](./sistema-lutadores-mvc)** | Full CRUD web application with entity relationships, back-end validation, and relational database persistence. | PHP, MySQL, Bootstrap, MVC/DAO | [View code](./sistema-lutadores-mvc) |
+| **[Fighter Management System](.mvc-crud-fighters-system)** | Full CRUD web application with entity relationships, back-end validation, and relational database persistence. | PHP, MySQL, Bootstrap, MVC/DAO | [View code](./sistema-lutadores-mvc) |
 
 
